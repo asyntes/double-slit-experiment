@@ -20,7 +20,7 @@ export const privacyContent: Record<PrivacyLanguage, PrivacyCopy> = {
     updated: 'Ultimo aggiornamento: 18 settembre 2026',
     back: 'Torna alla simulazione',
     intro:
-      'Questa informativa descrive come vengono trattati i dati personali in relazione alla simulazione Double Slit Experiment (https://double-slit.vercel.app), ai sensi del Regolamento (UE) 2016/679 (GDPR) e della normativa italiana applicabile.',
+      'Questa informativa descrive come vengono trattati i dati personali in relazione alla simulazione Double Slit Experiment (https://double-slit.asyntes.com), ai sensi del Regolamento (UE) 2016/679 (GDPR) e della normativa italiana applicabile.',
     sections: [
       {
         title: 'Titolare del trattamento',
@@ -95,7 +95,7 @@ export const privacyContent: Record<PrivacyLanguage, PrivacyCopy> = {
     updated: 'Last updated: 18 September 2026',
     back: 'Back to the simulation',
     intro:
-      'This notice describes how personal data is processed in relation to the Double Slit Experiment simulation (https://double-slit.vercel.app), under Regulation (EU) 2016/679 (GDPR) and applicable Italian law.',
+      'This notice describes how personal data is processed in relation to the Double Slit Experiment simulation (https://double-slit.asyntes.com), under Regulation (EU) 2016/679 (GDPR) and applicable Italian law.',
     sections: [
       {
         title: 'Data controller',
