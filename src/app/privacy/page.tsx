@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: 'Privacy | Double Slit Experiment',
     description:
       'Informativa privacy della simulazione Double Slit Experiment di Asyntes.',
-    url: 'https://double-slit.vercel.app/privacy',
+    url: 'https://double-slit.asyntes.com/privacy',
     type: 'website',
   },
 };
